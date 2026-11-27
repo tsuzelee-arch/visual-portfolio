@@ -3245,5 +3245,141 @@
         }
       }
     }
+  },
+  "v04-portrait": {
+    "key": "videos-v1|135981407-1795546249132|1",
+    "entry": {
+      "cover": {
+        "base": "v04-portrait/poster",
+        "width": 480,
+        "height": 853,
+        "widths": [
+          480
+        ],
+        "color": "#080808"
+      },
+      "video": {
+        "poster": {
+          "base": "v04-portrait/poster",
+          "width": 480,
+          "height": 853,
+          "widths": [
+            480
+          ],
+          "color": "#080808"
+        },
+        "preview": {
+          "src": "v04-portrait/preview.mp4",
+          "width": 480,
+          "height": 854,
+          "bytes": 186126,
+          "hasAudio": false
+        },
+        "full": {
+          "src": "v04-portrait/full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "duration": 30,
+          "bytes": 4330957,
+          "hasAudio": true
+        }
+      }
+    }
+  },
+  "v05-aether-phone-preview": {
+    "key": "videos-v1|27870963-1795617670265|1",
+    "entry": {
+      "cover": {
+        "base": "v05-aether-phone-preview/poster",
+        "width": 480,
+        "height": 853,
+        "widths": [
+          480
+        ],
+        "color": "#181818"
+      },
+      "video": {
+        "poster": {
+          "base": "v05-aether-phone-preview/poster",
+          "width": 480,
+          "height": 853,
+          "widths": [
+            480
+          ],
+          "color": "#181818"
+        },
+        "preview": {
+          "src": "v05-aether-phone-preview/preview.mp4",
+          "width": 480,
+          "height": 854,
+          "bytes": 231163,
+          "hasAudio": false
+        },
+        "full": {
+          "src": "v05-aether-phone-preview/full.mp4",
+          "width": 1080,
+          "height": 1920,
+          "duration": 12,
+          "bytes": 3008280,
+          "hasAudio": true
+        }
+      }
+    }
+  },
+  "intro": {
+    "key": "videos-v1|18672365-1795692838339|5|backdrop-v3",
+    "entry": {
+      "cover": {
+        "base": "intro/poster",
+        "width": 480,
+        "height": 270,
+        "widths": [
+          480
+        ],
+        "color": "#080808"
+      },
+      "video": {
+        "poster": {
+          "base": "intro/poster",
+          "width": 480,
+          "height": 270,
+          "widths": [
+            480
+          ],
+          "color": "#080808"
+        },
+        "preview": {
+          "src": "intro/preview.mp4",
+          "width": 480,
+          "height": 270,
+          "bytes": 33733,
+          "hasAudio": false
+        },
+        "full": {
+          "src": "intro/full.mp4",
+          "width": 1080,
+          "height": 608,
+          "duration": 60,
+          "bytes": 4510971,
+          "hasAudio": false
+        },
+        "backdrop": {
+          "poster": {
+            "base": "intro/backdrop",
+            "width": 640,
+            "height": 360,
+            "widths": [
+              640
+            ],
+            "color": "#080808"
+          },
+          "src": "intro/backdrop.mp4",
+          "width": 640,
+          "height": 360,
+          "bytes": 833982,
+          "hasAudio": false
+        }
+      }
+    }
   }
 }

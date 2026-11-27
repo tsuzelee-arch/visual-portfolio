@@ -1,0 +1,19 @@
+3:"$Sreact.fragment"
+4:"/visual-portfolio/_next/static/chunks/3oznrk60vwvhj.js"
+5:I[97367,["$4"],"OutletBoundary"]
+6:"$Sreact.suspense"
+a:"ViewportBoundary"
+b:I[97367,["$4"],"$a"]
+c:"MetadataBoundary"
+d:I[97367,["$4"],"$c"]
+9:X
+2:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$3","c",{"children":[null,null,["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"p":"$@8","v":null,"s":"$9"}}]]
+1:[["children",{"s":"(home)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$Lb",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$Ld",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$6",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"作品集"}]]}]}],null]}],null]}],"p":"$@e","v":null,"s":"$9"}},"a":"$@f","u":"$@10","b":"Aioe6h3jXFdyMYuCKPPBD"}
+7:null
+10:true
+9:300
+9:C
+f:0
+e:"$undefined"
+8:"$undefined"

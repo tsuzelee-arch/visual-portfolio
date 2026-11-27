@@ -1,5 +1,6 @@
-:HL["/visual-portfolio/_next/static/chunks/1kc3yi_tivcwf.css","style"]
-3:[["children",{"s":"__PAGE__","h":160}]]
-2:[["children",{"s":{"n":"slug","t":"d","k":"s02-social-posts","s":[]},"h":65632,"c":"$Q3"}]]
-1:[["children",{"s":"work","h":131168,"c":"$Q2"}]]
-0:{"b":"UDICNmW1dpKKX5_GQ4_I9","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+:HL["/visual-portfolio/_next/static/chunks/2pxlm69svgus8.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"s02-social-posts","s":[]},"h":65632,"c":"$Q4"}]]
+2:[["children",{"s":"work","h":131136,"c":"$Q3"}]]
+1:[["children",{"s":"(home)","h":131104,"c":"$Q2"}]]
+0:{"b":"Aioe6h3jXFdyMYuCKPPBD","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
