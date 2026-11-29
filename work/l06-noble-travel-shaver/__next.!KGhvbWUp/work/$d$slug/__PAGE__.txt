@@ -1,20 +1,20 @@
 3:"$Sreact.fragment"
-4:"static/chunks/500-fc3b64d9ff4a32a7.js"
-5:"static/chunks/app/(home)/work/layout-c2d06dfb40b622db.js"
-6:I[9241,["500","$4","636","$5"],"WorkCard"]
-7:I[7121,[],""]
-8:I[4581,[],""]
+4:"static/chunks/568-66e5f4bdc1fba52f.js"
+5:"static/chunks/app/(home)/work/layout-d684e0e09ac9a990.js"
+6:I[1265,["568","$4","636","$5"],"WorkCard"]
+7:I[1133,[],""]
+8:I[4297,[],""]
 f:"$Sreact.view_transition"
-18:"static/chunks/app/(home)/work/%5Bslug%5D/page-c87513f8ccb295c9.js"
-19:I[9391,["500","$4","869","$18"],"TopButton"]
-1a:I[8500,["500","$4","869","$18"],""]
-1b:I[2368,["500","$4","869","$18"],"ArrowKeys"]
-1c:I[484,[],"OutletBoundary"]
+18:"static/chunks/app/(home)/work/%5Bslug%5D/page-dc10c30ff51d37bb.js"
+19:I[9447,["568","$4","869","$18"],"TopButton"]
+1a:I[9568,["568","$4","869","$18"],""]
+1b:I[4730,["568","$4","869","$18"],"ArrowKeys"]
+1c:I[1872,[],"OutletBoundary"]
 1d:"$Sreact.suspense"
 20:"ViewportBoundary"
-21:I[484,[],"$20"]
+21:I[1872,[],"$20"]
 22:"MetadataBoundary"
-23:I[484,[],"$22"]
+23:I[1872,[],"$22"]
 a:X
 d:X
 d:C
@@ -30,7 +30,7 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$"
 b:[["children",{"s":{"n":"slug","t":"d","k":"l06-noble-travel-shaver","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
 2:[["children",{"s":"work","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"}]]
 1:[["children",{"s":"(home)","h":131104,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"NOBLE 經典輕巧隨行刮鬍刀｜作品集"}],["$","meta","1",{"name":"description","content":"導購頁 · 長頁"}],["$","meta","2",{"property":"og:title","content":"NOBLE 經典輕巧隨行刮鬍刀"}],["$","meta","3",{"property":"og:description","content":"導購頁 · 長頁"}],["$","meta","4",{"property":"og:url","content":"/work/l06-noble-travel-shaver"}],["$","meta","5",{"property":"og:site_name","content":"作品集"}],["$","meta","6",{"property":"og:locale","content":"zh_TW"}],["$","meta","7",{"property":"og:image","content":"http://localhost:3000/visual-portfolio/media/l06-noble-travel-shaver/og.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"NOBLE 經典輕巧隨行刮鬍刀"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"NOBLE 經典輕巧隨行刮鬍刀"}],["$","meta","14",{"name":"twitter:description","content":"導購頁 · 長頁"}],["$","meta","15",{"name":"twitter:image","content":"http://localhost:3000/visual-portfolio/media/l06-noble-travel-shaver/og.jpg"}],["$","meta","16",{"name":"twitter:image:alt","content":"NOBLE 經典輕巧隨行刮鬍刀"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$a"}},"a":"$@25","u":"$@26","b":"Q4VhNSSNZgsDfPJ-sTspi"}
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"NOBLE 經典輕巧隨行刮鬍刀｜作品集"}],["$","meta","1",{"name":"description","content":"導購頁 · 長頁"}],["$","meta","2",{"property":"og:title","content":"NOBLE 經典輕巧隨行刮鬍刀"}],["$","meta","3",{"property":"og:description","content":"導購頁 · 長頁"}],["$","meta","4",{"property":"og:url","content":"/work/l06-noble-travel-shaver"}],["$","meta","5",{"property":"og:site_name","content":"作品集"}],["$","meta","6",{"property":"og:locale","content":"zh_TW"}],["$","meta","7",{"property":"og:image","content":"http://localhost:3000/visual-portfolio/media/l06-noble-travel-shaver/og.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"NOBLE 經典輕巧隨行刮鬍刀"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"NOBLE 經典輕巧隨行刮鬍刀"}],["$","meta","14",{"name":"twitter:description","content":"導購頁 · 長頁"}],["$","meta","15",{"name":"twitter:image","content":"http://localhost:3000/visual-portfolio/media/l06-noble-travel-shaver/og.jpg"}],["$","meta","16",{"name":"twitter:image:alt","content":"NOBLE 經典輕巧隨行刮鬍刀"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$a"}},"a":"$@25","u":"$@26","b":"VXN0DFvZdOi2KOfm7TQeE"}
 1e:null
 26:true
 a:300

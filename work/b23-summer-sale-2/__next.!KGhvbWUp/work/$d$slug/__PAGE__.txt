@@ -1,17 +1,17 @@
 3:"$Sreact.fragment"
-4:"static/chunks/500-fc3b64d9ff4a32a7.js"
-5:"static/chunks/app/(home)/work/layout-c2d06dfb40b622db.js"
-6:I[9241,["500","$4","636","$5"],"WorkCard"]
-7:I[7121,[],""]
-8:I[4581,[],""]
+4:"static/chunks/568-66e5f4bdc1fba52f.js"
+5:"static/chunks/app/(home)/work/layout-d684e0e09ac9a990.js"
+6:I[1265,["568","$4","636","$5"],"WorkCard"]
+7:I[1133,[],""]
+8:I[4297,[],""]
 f:"$Sreact.view_transition"
-10:"static/chunks/app/(home)/work/%5Bslug%5D/page-c87513f8ccb295c9.js"
-11:I[5063,["500","$4","869","$10"],"Lightbox"]
-14:I[8500,["500","$4","869","$10"],""]
+10:"static/chunks/app/(home)/work/%5Bslug%5D/page-dc10c30ff51d37bb.js"
+11:I[3828,["568","$4","869","$10"],"Lightbox"]
+14:I[9568,["568","$4","869","$10"],""]
 19:"ViewportBoundary"
-1a:I[484,[],"$19"]
+1a:I[1872,[],"$19"]
 1b:"MetadataBoundary"
-1c:I[484,[],"$1b"]
+1c:I[1872,[],"$1b"]
 1d:"$Sreact.suspense"
 a:X
 d:X
@@ -22,9 +22,9 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$"
 b:[["children",{"s":{"n":"slug","t":"d","k":"b23-summer-sale-2","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
 2:[["children",{"s":"work","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"}]]
 1:[["children",{"s":"(home)","h":131104,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Summer Sale（第二款）｜作品集"}],["$","meta","1",{"name":"description","content":"UC · 跨平台 Banner · 2 個尺寸"}],["$","meta","2",{"property":"og:title","content":"Summer Sale（第二款）"}],["$","meta","3",{"property":"og:description","content":"UC · 跨平台 Banner · 2 個尺寸"}],["$","meta","4",{"property":"og:url","content":"/work/b23-summer-sale-2"}],["$","meta","5",{"property":"og:site_name","content":"作品集"}],["$","meta","6",{"property":"og:locale","content":"zh_TW"}],["$","meta","7",{"property":"og:image","content":"http://localhost:3000/visual-portfolio/media/b23-summer-sale-2/og.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Summer Sale（第二款）"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Summer Sale（第二款）"}],["$","meta","14",{"name":"twitter:description","content":"UC · 跨平台 Banner · 2 個尺寸"}],["$","meta","15",{"name":"twitter:image","content":"http://localhost:3000/visual-portfolio/media/b23-summer-sale-2/og.jpg"}],["$","meta","16",{"name":"twitter:image:alt","content":"Summer Sale（第二款）"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$a"}},"a":"$@1f","u":"$@20","b":"Q4VhNSSNZgsDfPJ-sTspi"}
-21:I[2368,["500","$4","869","$10"],"ArrowKeys"]
-22:I[484,[],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Summer Sale（第二款）｜作品集"}],["$","meta","1",{"name":"description","content":"UC · 跨平台 Banner · 2 個尺寸"}],["$","meta","2",{"property":"og:title","content":"Summer Sale（第二款）"}],["$","meta","3",{"property":"og:description","content":"UC · 跨平台 Banner · 2 個尺寸"}],["$","meta","4",{"property":"og:url","content":"/work/b23-summer-sale-2"}],["$","meta","5",{"property":"og:site_name","content":"作品集"}],["$","meta","6",{"property":"og:locale","content":"zh_TW"}],["$","meta","7",{"property":"og:image","content":"http://localhost:3000/visual-portfolio/media/b23-summer-sale-2/og.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Summer Sale（第二款）"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Summer Sale（第二款）"}],["$","meta","14",{"name":"twitter:description","content":"UC · 跨平台 Banner · 2 個尺寸"}],["$","meta","15",{"name":"twitter:image","content":"http://localhost:3000/visual-portfolio/media/b23-summer-sale-2/og.jpg"}],["$","meta","16",{"name":"twitter:image:alt","content":"Summer Sale（第二款）"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$a"}},"a":"$@1f","u":"$@20","b":"VXN0DFvZdOi2KOfm7TQeE"}
+21:I[4730,["568","$4","869","$10"],"ArrowKeys"]
+22:I[1872,[],"OutletBoundary"]
 15:["$","span",null,{"className":"truncate text-14 group-hover:text-accent lg:text-16","children":"香氛噴霧新上市"}]
 16:["$","$L21",null,{"prev":{"slug":"b22-summer-sale","title":"Summer Sale"},"next":{"slug":"b24-fragrance-mist-launch","title":"香氛噴霧新上市"}}]
 17:["$","$L22",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]

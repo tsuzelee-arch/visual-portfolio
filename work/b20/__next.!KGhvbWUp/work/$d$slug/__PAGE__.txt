@@ -1,16 +1,16 @@
 3:"$Sreact.fragment"
-4:"static/chunks/500-fc3b64d9ff4a32a7.js"
-5:"static/chunks/app/(home)/work/layout-c2d06dfb40b622db.js"
-6:I[9241,["500","$4","636","$5"],"WorkCard"]
-7:I[7121,[],""]
-8:I[4581,[],""]
+4:"static/chunks/568-66e5f4bdc1fba52f.js"
+5:"static/chunks/app/(home)/work/layout-d684e0e09ac9a990.js"
+6:I[1265,["568","$4","636","$5"],"WorkCard"]
+7:I[1133,[],""]
+8:I[4297,[],""]
 f:"$Sreact.view_transition"
-10:"static/chunks/app/(home)/work/%5Bslug%5D/page-c87513f8ccb295c9.js"
-11:I[5063,["500","$4","869","$10"],"Lightbox"]
+10:"static/chunks/app/(home)/work/%5Bslug%5D/page-dc10c30ff51d37bb.js"
+11:I[3828,["568","$4","869","$10"],"Lightbox"]
 29:"ViewportBoundary"
-2a:I[484,[],"$29"]
+2a:I[1872,[],"$29"]
 2b:"MetadataBoundary"
-2c:I[484,[],"$2b"]
+2c:I[1872,[],"$2b"]
 2d:"$Sreact.suspense"
 a:X
 d:X
@@ -23,10 +23,10 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$"
 b:[["children",{"s":{"n":"slug","t":"d","k":"b20","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
 2:[["children",{"s":"work","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"}]]
 1:[["children",{"s":"(home)","h":131104,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L2a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"（16 個版位的完整活動，標題待填）｜作品集"}],["$","meta","1",{"name":"description","content":"跨平台 Banner · 16 個尺寸"}],["$","meta","2",{"property":"og:title","content":"（16 個版位的完整活動，標題待填）"}],["$","meta","3",{"property":"og:description","content":"跨平台 Banner · 16 個尺寸"}],["$","meta","4",{"property":"og:url","content":"/work/b20"}],["$","meta","5",{"property":"og:site_name","content":"作品集"}],["$","meta","6",{"property":"og:locale","content":"zh_TW"}],["$","meta","7",{"property":"og:image","content":"http://localhost:3000/visual-portfolio/media/b20/og.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"（16 個版位的完整活動，標題待填）"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"（16 個版位的完整活動，標題待填）"}],["$","meta","14",{"name":"twitter:description","content":"跨平台 Banner · 16 個尺寸"}],["$","meta","15",{"name":"twitter:image","content":"http://localhost:3000/visual-portfolio/media/b20/og.jpg"}],["$","meta","16",{"name":"twitter:image:alt","content":"（16 個版位的完整活動，標題待填）"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}]]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$a"}},"a":"$@2f","u":"$@30","b":"Q4VhNSSNZgsDfPJ-sTspi"}
-3d:I[8500,["500","$4","869","$10"],""]
-3e:I[2368,["500","$4","869","$10"],"ArrowKeys"]
-3f:I[484,[],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L2a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"（16 個版位的完整活動，標題待填）｜作品集"}],["$","meta","1",{"name":"description","content":"跨平台 Banner · 16 個尺寸"}],["$","meta","2",{"property":"og:title","content":"（16 個版位的完整活動，標題待填）"}],["$","meta","3",{"property":"og:description","content":"跨平台 Banner · 16 個尺寸"}],["$","meta","4",{"property":"og:url","content":"/work/b20"}],["$","meta","5",{"property":"og:site_name","content":"作品集"}],["$","meta","6",{"property":"og:locale","content":"zh_TW"}],["$","meta","7",{"property":"og:image","content":"http://localhost:3000/visual-portfolio/media/b20/og.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"（16 個版位的完整活動，標題待填）"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"（16 個版位的完整活動，標題待填）"}],["$","meta","14",{"name":"twitter:description","content":"跨平台 Banner · 16 個尺寸"}],["$","meta","15",{"name":"twitter:image","content":"http://localhost:3000/visual-portfolio/media/b20/og.jpg"}],["$","meta","16",{"name":"twitter:image:alt","content":"（16 個版位的完整活動，標題待填）"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}]]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$a"}},"a":"$@2f","u":"$@30","b":"VXN0DFvZdOi2KOfm7TQeE"}
+3d:I[9568,["568","$4","869","$10"],""]
+3e:I[4730,["568","$4","869","$10"],"ArrowKeys"]
+3f:I[1872,[],"OutletBoundary"]
 16:["$","source",null,{"type":"image/webp","srcSet":"/visual-portfolio/media/b20/11-480.webp 480w, /visual-portfolio/media/b20/11-960.webp 960w, /visual-portfolio/media/b20/11-1600.webp 1600w","sizes":"(min-width: 48rem) 1600px, 100vw"}]
 17:["$","img",null,{"src":"/visual-portfolio/media/b20/11-1600.webp","alt":"（16 個版位的完整活動，標題待填），跨平台 Banner，2000×500","width":1600,"height":400,"loading":"eager","decoding":"async","style":{"backgroundColor":"#38b8e8"},"className":"block h-auto w-full"}]
 18:["$","span",null,{"className":"inline-block bg-surface px-2 py-1 font-mono text-12 text-text-muted","children":[2000,"×",500]}]
