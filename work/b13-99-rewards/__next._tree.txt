@@ -1,6 +1,6 @@
-:HL["/visual-portfolio/_next/static/chunks/2pxlm69svgus8.css","style"]
+:HL["/visual-portfolio/_next/static/css/9a490ac716793365.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"b13-99-rewards","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"work","h":131136,"c":"$Q3"}]]
 1:[["children",{"s":"(home)","h":131104,"c":"$Q2"}]]
-0:{"b":"hweA5akn9sQ-3n2XXN2PQ","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"Q4VhNSSNZgsDfPJ-sTspi","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

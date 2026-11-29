@@ -1,36 +1,35 @@
 3:"$Sreact.fragment"
-4:"/visual-portfolio/_next/static/chunks/3oznrk60vwvhj.js"
-5:"/visual-portfolio/_next/static/chunks/2wj_yby5chdwe.js"
-6:"/visual-portfolio/_next/static/chunks/3axj3ax9f0pip.js"
-7:I[36576,["$4","$5","$6"],"WorkCard"]
-8:I[39756,["$4"],"default"]
-9:I[37457,["$4"],"default"]
-10:"$Sreact.view_transition"
-11:"/visual-portfolio/_next/static/chunks/2sp2qc-mtmoc4.js"
-12:I[96410,["$4","$5","$6","$11"],"VideoPlayer"]
-14:I[22016,["$4","$5","$6","$11"],""]
-15:I[70285,["$4","$5","$6","$11"],"ArrowKeys"]
-16:I[97367,["$4"],"OutletBoundary"]
-17:"$Sreact.suspense"
-1a:"ViewportBoundary"
-1b:I[97367,["$4"],"$1a"]
-1c:"MetadataBoundary"
-1d:I[97367,["$4"],"$1c"]
-b:X
-e:X
-e:C
-13:[["$","source",null,{"type":"image/avif","srcSet":"/visual-portfolio/media/v03-heater-ad-15s/poster-480.avif 480w","sizes":"480px"}],["$","source",null,{"type":"image/webp","srcSet":"/visual-portfolio/media/v03-heater-ad-15s/poster-480.webp 480w","sizes":"480px"}],["$","img",null,{"src":"/visual-portfolio/media/v03-heater-ad-15s/poster-480.webp","alt":"","width":480,"height":867,"loading":"eager","fetchPriority":"high","decoding":"async","style":{"backgroundColor":"#a8c8e8"},"className":"block h-auto w-full h-full! object-contain"}]]
-f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","$10","v03-heater-ad-15s",{"enter":"page-in","exit":"page-out","default":"none","children":["$","div",null,{"className":"min-h-0 flex-1 overflow-y-auto lg:grid lg:grid-cols-[2fr_1fr] lg:overflow-hidden","children":[["$","div",null,{"className":"p-4 lg:overflow-y-auto lg:p-6 lg:[container-type:size]","children":["$","$L12",null,{"src":"/visual-portfolio/media/v03-heater-ad-15s/full.mp4","duration":15,"hasAudio":true,"label":"暖風機投廣 15s，廣告影片，1080×1950","className":"relative mx-auto w-[min(100%,var(--w),(100dvh_-_9rem)_*_var(--ratio))] after:pointer-events-none after:absolute after:inset-0 after:border after:border-border lg:w-[min(100%,var(--w),100cqh_*_var(--ratio))]","style":{"aspectRatio":"1080 / 1950","--w":"1080px","--ratio":0.5538461538461539},"children":["$","picture",null,{"children":"$13"}]}]}],["$","aside",null,{"className":"cascade flex flex-col items-start gap-4 border-t border-border p-4 lg:overflow-y-auto lg:border-l lg:border-t-0 lg:p-6","children":[["$","h2",null,{"id":"card-title","className":"text-20 font-semibold tracking-tight lg:text-28","children":"暖風機投廣 15s"}],["$","p",null,{"className":"text-14 text-text-muted","children":"廣告影片 · 15 秒"}],["$","span",null,{"className":"inline-block bg-surface px-2 py-1 font-mono text-12 text-text-muted","children":[1080,"×",1950]}],"$undefined",["$","nav",null,{"aria-label":"切換作品","className":"grid grid-cols-2 gap-4 border-border mt-auto w-full border-t pt-4","children":[["$","$L14",null,{"replace":true,"scroll":false,"href":"/work/v02-outdoor-no-power","className":"pressable group flex min-h-11 min-w-0 flex-col gap-1 py-2","children":[["$","span",null,{"className":"text-12 text-text-muted","children":"上一件"}],["$","span",null,{"className":"truncate text-14 group-hover:text-accent lg:text-16","children":"戶外沒電"}]]}],["$","$L14",null,{"replace":true,"scroll":false,"href":"/work/l01-smart-pro-toothbrush","className":"pressable group flex min-h-11 min-w-0 flex-col gap-1 py-2 col-start-2 text-right","children":[["$","span",null,{"className":"text-12 text-text-muted","children":"下一件"}],["$","span",null,{"className":"truncate text-14 group-hover:text-accent lg:text-16","children":"智慧 PRO 掃震電動牙刷"}]]}]]}]]}],["$","$L15",null,{"prev":{"slug":"v02-outdoor-no-power","title":"戶外沒電"},"next":{"slug":"l01-smart-pro-toothbrush","title":"智慧 PRO 掃震電動牙刷"}}]]}]}]],[["$","script","script-0",{"src":"/visual-portfolio/_next/static/chunks/2sp2qc-mtmoc4.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$b"}}]]
-c:[["children",{"s":{"n":"slug","t":"d","k":"v03-heater-ad-15s","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
-2:[["children",{"s":"work","h":131136,"d":{"r":["$","$3","c",{"children":[[["$","script","script-0",{"src":"/visual-portfolio/_next/static/chunks/3axj3ax9f0pip.js","async":true}]],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"}]]
+4:"static/chunks/500-fc3b64d9ff4a32a7.js"
+5:"static/chunks/app/(home)/work/layout-c2d06dfb40b622db.js"
+6:I[9241,["500","$4","636","$5"],"WorkCard"]
+7:I[7121,[],""]
+8:I[4581,[],""]
+f:"$Sreact.view_transition"
+10:"static/chunks/app/(home)/work/%5Bslug%5D/page-c87513f8ccb295c9.js"
+11:I[7760,["500","$4","869","$10"],"VideoPlayer"]
+13:I[8500,["500","$4","869","$10"],""]
+14:I[2368,["500","$4","869","$10"],"ArrowKeys"]
+15:I[484,[],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[484,[],"$19"]
+1b:"MetadataBoundary"
+1c:I[484,[],"$1b"]
+a:X
+d:X
+d:C
+12:[["$","source",null,{"type":"image/avif","srcSet":"/visual-portfolio/media/v03-heater-ad-15s/poster-480.avif 480w","sizes":"480px"}],["$","source",null,{"type":"image/webp","srcSet":"/visual-portfolio/media/v03-heater-ad-15s/poster-480.webp 480w","sizes":"480px"}],["$","img",null,{"src":"/visual-portfolio/media/v03-heater-ad-15s/poster-480.webp","alt":"","width":480,"height":867,"loading":"eager","fetchPriority":"high","decoding":"async","style":{"backgroundColor":"#a8c8e8"},"className":"block h-auto w-full h-full! object-contain"}]]
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","$f","v03-heater-ad-15s",{"enter":"page-in","exit":"page-out","default":"none","children":["$","div",null,{"className":"min-h-0 flex-1 overflow-y-auto lg:grid lg:grid-cols-[2fr_1fr] lg:overflow-hidden","children":[["$","div",null,{"className":"p-4 lg:overflow-y-auto lg:p-6 lg:[container-type:size]","children":["$","$L11",null,{"src":"/visual-portfolio/media/v03-heater-ad-15s/full.mp4","duration":15,"hasAudio":true,"label":"暖風機投廣 15s，廣告影片，1080×1950","className":"relative mx-auto w-[min(100%,var(--w),(100dvh_-_9rem)_*_var(--ratio))] after:pointer-events-none after:absolute after:inset-0 after:border after:border-border lg:w-[min(100%,var(--w),100cqh_*_var(--ratio))]","style":{"aspectRatio":"1080 / 1950","--w":"1080px","--ratio":0.5538461538461539},"children":["$","picture",null,{"children":"$12"}]}]}],["$","aside",null,{"className":"cascade flex flex-col items-start gap-4 border-t border-border p-4 lg:overflow-y-auto lg:border-l lg:border-t-0 lg:p-6","children":[["$","h2",null,{"id":"card-title","className":"text-20 font-semibold tracking-tight lg:text-28","children":"暖風機投廣 15s"}],["$","p",null,{"className":"text-14 text-text-muted","children":"廣告影片 · 15 秒"}],["$","span",null,{"className":"inline-block bg-surface px-2 py-1 font-mono text-12 text-text-muted","children":[1080,"×",1950]}],"$undefined",["$","div",null,{"className":"flex flex-wrap gap-2","children":[["$","a",null,{"href":"/visual-portfolio/media/v03-heater-ad-15s/full.mp4","download":"v03-heater-ad-15s.mp4","className":"pressable inline-flex h-11 items-center justify-center gap-2 px-6 text-14 font-medium border border-border text-text hover:border-text","children":"下載影片"}],["$","a",null,{"href":"/visual-portfolio/media/v03-heater-ad-15s/poster-480.webp","download":"v03-heater-ad-15s.webp","className":"pressable inline-flex h-11 items-center justify-center gap-2 px-6 text-14 font-medium border border-border text-text hover:border-text","children":"下載封面圖片"}]]}],["$","nav",null,{"aria-label":"切換作品","className":"grid grid-cols-2 gap-4 border-border mt-auto w-full border-t pt-4","children":[["$","$L13",null,{"replace":true,"scroll":false,"href":"/work/v02-outdoor-no-power","className":"pressable group flex min-h-11 min-w-0 flex-col gap-1 py-2","children":[["$","span",null,{"className":"text-12 text-text-muted","children":"上一件"}],["$","span",null,{"className":"truncate text-14 group-hover:text-accent lg:text-16","children":"戶外沒電"}]]}],["$","$L13",null,{"replace":true,"scroll":false,"href":"/work/l01-smart-pro-toothbrush","className":"pressable group flex min-h-11 min-w-0 flex-col gap-1 py-2 col-start-2 text-right","children":[["$","span",null,{"className":"text-12 text-text-muted","children":"下一件"}],["$","span",null,{"className":"truncate text-14 group-hover:text-accent lg:text-16","children":"智慧 PRO 掃震電動牙刷"}]]}]]}]]}],["$","$L14",null,{"prev":{"slug":"v02-outdoor-no-power","title":"戶外沒電"},"next":{"slug":"l01-smart-pro-toothbrush","title":"智慧 PRO 掃震電動牙刷"}}]]}]}]],null,["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"slug","t":"d","k":"v03-heater-ad-15s","s":[]},"h":65632,"d":{"r":["$","$3","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+2:[["children",{"s":"work","h":131136,"d":{"r":["$","$3","c",{"children":[null,["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"}]]
 1:[["children",{"s":"(home)","h":131104,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"暖風機投廣 15s｜作品集"}],["$","meta","1",{"name":"description","content":"廣告影片 · 15 秒"}],["$","meta","2",{"property":"og:title","content":"暖風機投廣 15s"}],["$","meta","3",{"property":"og:description","content":"廣告影片 · 15 秒"}],["$","meta","4",{"property":"og:url","content":"/work/v03-heater-ad-15s"}],["$","meta","5",{"property":"og:site_name","content":"作品集"}],["$","meta","6",{"property":"og:locale","content":"zh_TW"}],["$","meta","7",{"property":"og:image","content":"http://localhost:3000/visual-portfolio/media/v03-heater-ad-15s/og.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"暖風機投廣 15s"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"暖風機投廣 15s"}],["$","meta","14",{"name":"twitter:description","content":"廣告影片 · 15 秒"}],["$","meta","15",{"name":"twitter:image","content":"http://localhost:3000/visual-portfolio/media/v03-heater-ad-15s/og.jpg"}],["$","meta","16",{"name":"twitter:image:alt","content":"暖風機投廣 15s"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$b"}},"a":"$@1f","u":"$@20","b":"hweA5akn9sQ-3n2XXN2PQ"}
-18:null
-20:true
-b:300
-b:C
-1f:0
-d:"$undefined"
-a:"$undefined"
-1e:"$undefined"
-19:"$undefined"
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"暖風機投廣 15s｜作品集"}],["$","meta","1",{"name":"description","content":"廣告影片 · 15 秒"}],["$","meta","2",{"property":"og:title","content":"暖風機投廣 15s"}],["$","meta","3",{"property":"og:description","content":"廣告影片 · 15 秒"}],["$","meta","4",{"property":"og:url","content":"/work/v03-heater-ad-15s"}],["$","meta","5",{"property":"og:site_name","content":"作品集"}],["$","meta","6",{"property":"og:locale","content":"zh_TW"}],["$","meta","7",{"property":"og:image","content":"http://localhost:3000/visual-portfolio/media/v03-heater-ad-15s/og.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"暖風機投廣 15s"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"暖風機投廣 15s"}],["$","meta","14",{"name":"twitter:description","content":"廣告影片 · 15 秒"}],["$","meta","15",{"name":"twitter:image","content":"http://localhost:3000/visual-portfolio/media/v03-heater-ad-15s/og.jpg"}],["$","meta","16",{"name":"twitter:image:alt","content":"暖風機投廣 15s"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}]]}]}],null]}],null]}],"p":"$@1d","v":null,"s":"$a"}},"a":"$@1e","u":"$@1f","b":"Q4VhNSSNZgsDfPJ-sTspi"}
+17:null
+1f:true
+a:300
+a:C
+1e:0
+c:"$undefined"
+9:"$undefined"
+1d:"$undefined"
+18:"$undefined"
