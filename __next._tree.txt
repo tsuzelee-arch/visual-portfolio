@@ -1,4 +1,5 @@
-:HL["/visual-portfolio/_next/static/css/ea100e7c99bde363.css","style"]
-2:[["children",{"s":"__PAGE__","h":128}]]
-1:[["children",{"s":"(home)","h":32,"c":"$Q2"}]]
-0:{"b":"VXN0DFvZdOi2KOfm7TQeE","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+:HL["/visual-portfolio/_next/static/css/0960eb8c0d24cdde.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["wall",{"s":"(__SLOT__)","h":96,"c":"$Q3"}],["children",{"s":"__PAGE__"}]]
+1:[["children",{"s":"(home)","h":96,"c":"$Q2"}]]
+0:{"b":"Nfqx0O8p0pkq2ZH69V5rS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
