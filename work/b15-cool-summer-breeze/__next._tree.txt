@@ -1,6 +1,6 @@
-:HL["/visual-portfolio/_next/static/css/0960eb8c0d24cdde.css","style"]
+:HL["/visual-portfolio/_next/static/css/d27a989259db5149.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"b15-cool-summer-breeze","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"work","h":131168,"c":"$Q3"}],["wall",{"s":"__DEFAULT__"}]]
 1:[["children",{"s":"(home)","h":131168,"c":"$Q2"}]]
-0:{"b":"Nfqx0O8p0pkq2ZH69V5rS","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"A92iwZTF2BjIhEGEu_HhD","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
