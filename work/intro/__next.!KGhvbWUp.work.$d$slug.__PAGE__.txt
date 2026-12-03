@@ -1,46 +1,47 @@
 1:"$Sreact.fragment"
-2:"static/chunks/app/layout-973ca7d13ec0a085.js"
+2:"static/chunks/app/layout-f068dbf92c71cf69.js"
 3:I[5837,["177","$2"],"MotionToggle"]
 4:I[7121,[],""]
 5:I[4581,[],""]
 6:"$Sreact.view_transition"
 7:"static/chunks/500-fc3b64d9ff4a32a7.js"
-8:"static/chunks/app/(home)/work/%5Bslug%5D/page-445d827aadf30706.js"
-9:I[8500,["500","$7","869","$8"],""]
-a:I[5150,["177","$2"],"RouteFocus"]
-e:"static/chunks/app/(home)/layout-c5f01953db9d440b.js"
-f:I[685,["790","$e"],"CardHistory"]
-12:"static/chunks/app/(home)/work/layout-9360ff97706e361a.js"
-13:I[9241,["500","$7","636","$12"],"WorkCard"]
-19:I[7760,["500","$7","869","$8"],"VideoPlayer"]
-1f:"ViewportBoundary"
-20:I[484,[],"$1f"]
-21:"MetadataBoundary"
-22:I[484,[],"$21"]
-23:"$Sreact.suspense"
-:HL["/visual-portfolio/_next/static/css/0ed234aab53b0250.css","style"]
-c:X
-17:X
-17:C
-1a:[["$","source",null,{"type":"image/avif","srcSet":"/visual-portfolio/media/intro/poster-480.avif 480w","sizes":"480px"}],["$","source",null,{"type":"image/webp","srcSet":"/visual-portfolio/media/intro/poster-480.webp 480w","sizes":"480px"}],["$","img",null,{"src":"/visual-portfolio/media/intro/poster-480.webp","alt":"","width":480,"height":270,"loading":"eager","fetchPriority":"high","suppressHydrationWarning":false,"decoding":"async","style":{"backgroundColor":"#080808"},"className":"block h-auto w-full h-full! object-contain"}]]
-18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$6","intro",{"enter":"page-in","exit":"page-out","default":"none","children":["$","div",null,{"className":"min-h-0 flex-1 overflow-y-auto lg:grid lg:grid-cols-[2fr_1fr] lg:overflow-hidden","children":[["$","div",null,{"className":"p-4 lg:overflow-y-auto lg:p-6 lg:[container-type:size]","children":["$","$L19",null,{"src":"/visual-portfolio/media/intro/full.mp4","duration":60,"hasAudio":true,"label":"介紹影片，廣告影片，1080×608","className":"relative mx-auto w-[min(100%,var(--w),(100dvh_-_9rem)_*_var(--ratio))] after:pointer-events-none after:absolute after:inset-0 after:border after:border-border lg:w-[min(100%,var(--w),100cqh_*_var(--ratio))]","style":{"aspectRatio":"1080 / 608","--w":"1080px","--ratio":1.7763157894736843},"children":["$","picture",null,{"children":"$1a"}]}]}],["$","aside",null,{"className":"cascade flex flex-col items-start gap-4 border-t border-border p-4 lg:overflow-y-auto lg:border-l lg:border-t-0 lg:p-6","children":[["$","h2",null,{"id":"card-title","className":"text-20 font-semibold tracking-tight lg:text-28","children":"介紹影片"}],["$","p",null,{"className":"text-14 text-text-muted","children":"廣告影片 · 60 秒"}],["$","span",null,{"className":"inline-block bg-surface px-2 py-1 font-mono text-12 text-text-muted","children":[1080,"×",608]}],"$undefined",["$","div",null,{"className":"flex flex-wrap gap-2","children":[["$","a",null,{"href":"/visual-portfolio/media/intro/full.mp4","download":"intro.mp4","className":"pressable inline-flex h-11 items-center justify-center gap-2 px-6 text-14 font-medium border border-border text-text hover:border-text","children":"下載影片"}],["$","a",null,{"href":"/visual-portfolio/media/intro/poster-480.webp","download":"intro.webp","className":"pressable inline-flex h-11 items-center justify-center gap-2 px-6 text-14 font-medium border border-border text-text hover:border-text","children":"下載封面圖片"}]]}],"$L1b"]}],"$L1c"]}]}]],null,"$L1d"]}],"p":"$@1e","v":null,"s":"$c"}}]]
-15:[["children",{"s":{"n":"slug","t":"d","k":"intro","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@16","v":"$17","s":"$c"},"c":"$Q18"}]]
-11:[["children",{"s":"work","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L13",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]}]]}],"p":"$@14","v":null,"s":"$c"},"c":"$Q15"}]]
-d:[["children",{"s":"(home)","h":131168,"d":{"r":["$","$1","c",{"children":[null,[["$","$L4",null,{"parallelRouterKey":"wall","template":["$","$L5",null,{}]}],["$","$Lf",null,{}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]]}],"p":"$@10","v":null,"s":"$c"},"c":"$Q11"}]]
-0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/visual-portfolio/_next/static/css/0ed234aab53b0250.css","precedence":"next"}]],["$","html",null,{"lang":"zh-Hant","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex min-h-dvh flex-col","children":[["$","a",null,{"href":"#main","className":"pressable sr-only z-toast bg-accent text-14 font-medium text-accent-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-2 focus:px-4 focus:py-3","children":"跳至主要內容"}],["$","header",null,{"className":"fixed inset-x-0 top-0 z-nav h-14 border-b border-border bg-bg","children":["$","div",null,{"className":"mx-auto w-full max-w-page px-4 lg:px-8 flex h-full items-center","children":[["$","span",null,{"className":"flex h-11 items-center font-sans text-16 font-semibold text-accent","children":"Portfolio"}],["$","$L3",null,{}]]}]}],["$","main",null,{"id":"main","tabIndex":-1,"className":"flex-1 pt-14 outline-none","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","$6",null,{"enter":"page-in","exit":"page-out","default":"none","children":["$","div",null,{"className":"mx-auto w-full max-w-page px-4 lg:px-8 flex flex-col items-start gap-6 py-24","children":[["$","h1",null,{"className":"text-28 font-semibold tracking-tight lg:text-56","children":"找不到頁面"}],["$","$L9",null,{"href":"/","className":"pressable inline-flex h-11 items-center justify-center gap-2 px-6 text-14 font-medium disabled:cursor-not-allowed disabled:opacity-40 border border-border text-text not-disabled:hover:border-text","children":"返回作品"}]]}]}],[]]}]}],["$","footer",null,{"className":"border-t border-border","children":["$","div",null,{"className":"mx-auto w-full max-w-page px-4 lg:px-8 py-8","children":["$","p",null,{"className":"text-14 text-text-muted","children":["© ",2026," ","作品集"]}]}]}],["$","$La",null,{}]]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"介紹影片｜作品集"}],["$","meta","1",{"name":"description","content":"廣告影片 · 60 秒"}],["$","meta","2",{"property":"og:title","content":"介紹影片"}],["$","meta","3",{"property":"og:description","content":"廣告影片 · 60 秒"}],["$","meta","4",{"property":"og:url","content":"/work/intro"}],["$","meta","5",{"property":"og:site_name","content":"作品集"}],["$","meta","6",{"property":"og:locale","content":"zh_TW"}],["$","meta","7",{"property":"og:image","content":"http://localhost:3000/visual-portfolio/media/intro/og.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"介紹影片"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"介紹影片"}],["$","meta","14",{"name":"twitter:description","content":"廣告影片 · 60 秒"}],["$","meta","15",{"name":"twitter:image","content":"http://localhost:3000/visual-portfolio/media/intro/og.jpg"}],["$","meta","16",{"name":"twitter:image:alt","content":"介紹影片"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$c"}},"a":"$@25","u":"$@26","b":"TU7I1mDBbq4fyY8JD5UbQ"}
-27:I[2368,["500","$7","869","$8"],"ArrowKeys"]
-28:I[484,[],"OutletBoundary"]
-1b:["$","nav",null,{"aria-label":"切換作品","className":"grid grid-cols-2 gap-4 border-border mt-auto w-full border-t pt-4","children":[null,null]}]
-1c:["$","$L27",null,{"prev":null,"next":null}]
-1d:["$","$L28",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]
-c:300
-29:null
-26:true
-c:C
-25:0
-16:"$undefined"
-14:"$undefined"
-10:"$undefined"
-b:"$undefined"
-24:"$undefined"
-1e:"$undefined"
+8:"static/chunks/564-1e760cf8cfbfd085.js"
+9:"static/chunks/app/(home)/work/%5Bslug%5D/page-1bbfc8a44052c6e3.js"
+a:I[8500,["500","$7","564","$8","869","$9"],""]
+b:I[5150,["177","$2"],"RouteFocus"]
+f:"static/chunks/app/(home)/layout-f21636bdbe66a406.js"
+10:I[685,["790","$f"],"CardHistory"]
+13:"static/chunks/app/(home)/work/layout-e5b356e7f4852661.js"
+14:I[9241,["500","$7","636","$13"],"WorkCard"]
+1a:I[7760,["500","$7","564","$8","869","$9"],"VideoPlayer"]
+20:"ViewportBoundary"
+21:I[484,[],"$20"]
+22:"MetadataBoundary"
+23:I[484,[],"$22"]
+24:"$Sreact.suspense"
+:HL["/visual-portfolio/_next/static/css/090fe4bc6908c6d9.css","style"]
+d:X
+18:X
+18:C
+1b:[["$","source",null,{"type":"image/avif","srcSet":"/visual-portfolio/media/intro/poster-480.avif 480w","sizes":"480px"}],["$","source",null,{"type":"image/webp","srcSet":"/visual-portfolio/media/intro/poster-480.webp 480w","sizes":"480px"}],["$","img",null,{"src":"/visual-portfolio/media/intro/poster-480.webp","alt":"","width":480,"height":270,"loading":"eager","fetchPriority":"high","suppressHydrationWarning":false,"decoding":"async","style":{"backgroundColor":"#080808"},"className":"block h-auto w-full h-full! object-contain"}]]
+19:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$6","intro",{"enter":"page-in","exit":"page-out","default":"none","children":["$","div",null,{"className":"min-h-0 flex-1 overflow-y-auto lg:grid lg:grid-cols-[2fr_1fr] lg:overflow-hidden","children":[["$","div",null,{"className":"p-4 lg:overflow-y-auto lg:p-6 lg:[container-type:size]","children":["$","$L1a",null,{"src":"/visual-portfolio/media/intro/full.mp4","duration":60,"hasAudio":true,"label":"介紹影片，廣告影片，1080×608","className":"relative mx-auto w-[min(100%,var(--w),(100dvh_-_9rem)_*_var(--ratio))] after:pointer-events-none after:absolute after:inset-0 after:border after:border-border lg:w-[min(100%,var(--w),100cqh_*_var(--ratio))]","style":{"aspectRatio":"1080 / 608","--w":"1080px","--ratio":1.7763157894736843},"children":["$","picture",null,{"children":"$1b"}]}]}],["$","aside",null,{"className":"cascade flex flex-col items-start gap-4 border-t border-border p-4 lg:overflow-y-auto lg:border-l lg:border-t-0 lg:p-6","children":[["$","h2",null,{"id":"card-title","className":"text-20 font-semibold tracking-tight lg:text-28","children":"介紹影片"}],["$","p",null,{"className":"text-14 text-text-muted","children":"廣告影片 · 60 秒"}],["$","span",null,{"className":"inline-block bg-surface px-2 py-1 font-mono text-12 text-text-muted","children":[1080,"×",608]}],"$undefined",["$","div",null,{"className":"flex flex-wrap gap-2","children":[["$","a",null,{"href":"/visual-portfolio/media/intro/full.mp4","download":"intro.mp4","className":"pressable inline-flex h-11 items-center justify-center gap-2 px-6 text-14 font-medium border border-border text-text hover:border-text","children":"下載影片"}],["$","a",null,{"href":"/visual-portfolio/media/intro/poster-480.webp","download":"intro.webp","className":"pressable inline-flex h-11 items-center justify-center gap-2 px-6 text-14 font-medium border border-border text-text hover:border-text","children":"下載封面圖片"}]]}],"$L1c"]}],"$L1d"]}]}]],null,"$L1e"]}],"p":"$@1f","v":null,"s":"$d"}}]]
+16:[["children",{"s":{"n":"slug","t":"d","k":"intro","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@17","v":"$18","s":"$d"},"c":"$Q19"}]]
+12:[["children",{"s":"work","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L14",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]}]]}],"p":"$@15","v":null,"s":"$d"},"c":"$Q16"}]]
+e:[["children",{"s":"(home)","h":131168,"d":{"r":["$","$1","c",{"children":[null,[["$","$L4",null,{"parallelRouterKey":"wall","template":["$","$L5",null,{}]}],["$","$L10",null,{}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]]}],"p":"$@11","v":null,"s":"$d"},"c":"$Q12"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/visual-portfolio/_next/static/css/090fe4bc6908c6d9.css","precedence":"next"}]],["$","html",null,{"lang":"zh-Hant","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex min-h-dvh flex-col","children":[["$","a",null,{"href":"#main","className":"pressable sr-only z-toast bg-accent text-14 font-medium text-accent-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-2 focus:px-4 focus:py-3","children":"跳至主要內容"}],["$","header",null,{"className":"fixed inset-x-0 top-0 z-nav h-14 border-b border-border bg-bg","children":["$","div",null,{"className":"mx-auto w-full max-w-page px-4 lg:px-8 flex h-full items-center","children":[["$","span",null,{"className":"flex h-11 items-center font-sans text-16 font-semibold text-accent","children":"Portfolio"}],["$","$L3",null,{}]]}]}],["$","main",null,{"id":"main","tabIndex":-1,"className":"flex-1 pt-14 outline-none","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","$6",null,{"enter":"page-in","exit":"page-out","default":"none","children":["$","div",null,{"className":"mx-auto w-full max-w-page px-4 lg:px-8 flex flex-col items-start gap-6 py-24","children":[["$","h1",null,{"className":"text-28 font-semibold tracking-tight lg:text-56","children":"找不到頁面"}],["$","$La",null,{"href":"/","className":"pressable inline-flex h-11 items-center justify-center gap-2 px-6 text-14 font-medium disabled:cursor-not-allowed disabled:opacity-40 border border-border text-text not-disabled:hover:border-text","children":"返回作品"}]]}]}],[]]}]}],["$","footer",null,{"className":"border-t border-border","children":["$","div",null,{"className":"mx-auto w-full max-w-page px-4 lg:px-8 py-8","children":["$","p",null,{"className":"text-14 text-text-muted","children":["© ",2026," ","作品集"]}]}]}],["$","$Lb",null,{}]]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"介紹影片｜作品集"}],["$","meta","1",{"name":"description","content":"廣告影片 · 60 秒"}],["$","meta","2",{"property":"og:title","content":"介紹影片"}],["$","meta","3",{"property":"og:description","content":"廣告影片 · 60 秒"}],["$","meta","4",{"property":"og:url","content":"/work/intro"}],["$","meta","5",{"property":"og:site_name","content":"作品集"}],["$","meta","6",{"property":"og:locale","content":"zh_TW"}],["$","meta","7",{"property":"og:image","content":"http://localhost:3000/visual-portfolio/media/intro/og.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"介紹影片"}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"介紹影片"}],["$","meta","14",{"name":"twitter:description","content":"廣告影片 · 60 秒"}],["$","meta","15",{"name":"twitter:image","content":"http://localhost:3000/visual-portfolio/media/intro/og.jpg"}],["$","meta","16",{"name":"twitter:image:alt","content":"介紹影片"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$d"}},"a":"$@26","u":"$@27","b":"IswKuXpW6Zqah3qiOlxQd"}
+28:I[2368,["500","$7","564","$8","869","$9"],"ArrowKeys"]
+29:I[484,[],"OutletBoundary"]
+1c:["$","nav",null,{"aria-label":"切換作品","className":"grid grid-cols-2 gap-4 border-border mt-auto w-full border-t pt-4","children":[null,null]}]
+1d:["$","$L28",null,{"prev":null,"next":null}]
+1e:["$","$L29",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
+d:300
+2a:null
+27:true
+d:C
+26:0
+17:"$undefined"
+15:"$undefined"
+11:"$undefined"
+c:"$undefined"
+25:"$undefined"
+1f:"$undefined"
