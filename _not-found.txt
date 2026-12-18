@@ -1,26 +1,27 @@
 1:"$Sreact.fragment"
-2:"static/chunks/app/layout-b6228bd9403c120c.js"
-3:I[7639,["177","$2"],"MotionToggle"]
-4:I[9630,[],""]
-5:I[1380,[],""]
-6:"$Sreact.view_transition"
-7:"static/chunks/825-1a8f209f3ada760f.js"
-8:"static/chunks/app/not-found-9820578a9b2ac729.js"
-9:I[5587,["825","$7","345","$8"],""]
-a:I[2320,["177","$2"],"RouteFocus"]
-e:I[887,[],"OutletBoundary"]
-f:"$Sreact.suspense"
-11:"ViewportBoundary"
-12:I[887,[],"$11"]
-14:"MetadataBoundary"
-15:I[887,[],"$14"]
-17:I[5718,[],"default",1]
-:HL["/visual-portfolio/_next/static/css/d3717c5abe5409ae.css","style"]
-c:X
-d:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$6",null,{"enter":"page-in","exit":"page-out","default":"none","children":["$","div",null,{"style":"$undefined","className":"mx-auto w-full max-w-page px-4 lg:px-8 flex flex-col items-start gap-6 py-24","children":[["$","h1",null,{"className":"text-28 font-semibold tracking-tight lg:text-56","children":"找不到頁面"}],["$","$L9",null,{"href":"/","className":"pressable inline-flex h-11 items-center justify-center gap-2 px-6 text-14 font-medium disabled:cursor-not-allowed disabled:opacity-40 border border-border text-text not-disabled:hover:border-text","children":"返回作品"}]]}]}],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":false,"v":null}}]]
-b:[["children",{"s":"_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qd"}]]
-0:{"P":null,"c":["","_not-found"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/visual-portfolio/_next/static/css/d3717c5abe5409ae.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex min-h-dvh flex-col","children":[["$","a",null,{"href":"#main","className":"pressable sr-only z-toast bg-accent text-14 font-medium text-accent-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-2 focus:px-4 focus:py-3","children":"跳至主要內容"}],["$","header",null,{"className":"masthead fixed inset-x-0 top-0 z-nav h-14 border-b border-border bg-bg","children":["$","div",null,{"style":"$undefined","className":"mx-auto w-full max-w-page px-4 lg:px-8 flex h-full items-center","children":[["$","span",null,{"className":"flex h-11 items-center font-sans text-16 font-semibold text-accent","children":[["$","svg",null,{"aria-hidden":"true","width":"36","height":"28","viewBox":"0 0 36 28","fill":"currentColor","children":["$","path",null,{"d":"M0 25 10 3h6L6 25zm10 0L20 3h6L16 25zm10 0L30 3h6L26 25z"}]}],"Portfolio"]}],["$","$L3",null,{}]]}]}],["$","main",null,{"id":"main","tabIndex":-1,"className":"flex-1 pt-14 outline-none","children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$6",null,{"enter":"page-in","exit":"page-out","default":"none","children":["$","div",null,{"style":"$undefined","className":"mx-auto w-full max-w-page px-4 lg:px-8 flex flex-col items-start gap-6 py-24","children":[["$","h1",null,{"className":"text-28 font-semibold tracking-tight lg:text-56","children":"找不到頁面"}],["$","$L9",null,{"href":"/","className":"pressable inline-flex h-11 items-center justify-center gap-2 px-6 text-14 font-medium disabled:cursor-not-allowed disabled:opacity-40 border border-border text-text not-disabled:hover:border-text","children":"返回作品"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"border-t border-border","children":["$","div",null,{"style":"$undefined","className":"mx-auto w-full max-w-page px-4 lg:px-8 py-8","children":["$","p",null,{"className":"text-14 text-text-muted","children":["© ",2026," ","作品集"]}]}]}],["$","$La",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Xu1YcoeduARuCFzjn1Eej"}
-c:C
-13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-10:null
-16:[["$","title","0",{"children":"找不到頁面｜作品集"}]]
+2:"static/chunks/app/layout-6b8e82cc73f71b0d.js"
+3:I[1532,["177","$2"],"HeroCurtain"]
+4:I[5837,["177","$2"],"MotionToggle"]
+5:I[7121,[],""]
+6:I[4581,[],""]
+7:"$Sreact.view_transition"
+8:"static/chunks/500-fc3b64d9ff4a32a7.js"
+9:"static/chunks/app/not-found-1aef552e31ca6f0d.js"
+a:I[8500,["500","$8","345","$9"],""]
+b:I[5150,["177","$2"],"RouteFocus"]
+f:I[484,[],"OutletBoundary"]
+10:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[484,[],"$12"]
+15:"MetadataBoundary"
+16:I[484,[],"$15"]
+18:I[7123,[],"default",1]
+:HL["/visual-portfolio/_next/static/css/73cb010128b9f061.css","style"]
+d:X
+e:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$7",null,{"enter":"page-in","exit":"page-out","default":"none","children":["$","div",null,{"style":"$undefined","className":"mx-auto w-full max-w-page px-4 lg:px-8 flex flex-col items-start gap-6 py-24","children":[["$","h1",null,{"className":"text-28 font-semibold tracking-tight lg:text-56","children":"找不到頁面"}],["$","$La",null,{"href":"/","className":"pressable inline-flex h-11 items-center justify-center gap-2 px-6 text-14 font-medium disabled:cursor-not-allowed disabled:opacity-40 border border-border text-text not-disabled:hover:border-text","children":"返回作品"}]]}]}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":false,"v":null}}]]
+c:[["children",{"s":"_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qe"}]]
+0:{"P":null,"c":["","_not-found"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/visual-portfolio/_next/static/css/73cb010128b9f061.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"zh-Hant","suppressHydrationWarning":true,"children":["$","body",null,{"className":"flex min-h-dvh flex-col","children":[["$","a",null,{"href":"#main","className":"pressable sr-only z-toast bg-accent text-14 font-medium text-accent-ink focus:not-sr-only focus:fixed focus:left-4 focus:top-2 focus:px-4 focus:py-3","children":"跳至主要內容"}],["$","$L3",null,{}],["$","header",null,{"className":"masthead fixed inset-x-0 top-0 z-nav h-14 border-b border-border bg-bg","children":["$","div",null,{"style":"$undefined","className":"mx-auto w-full max-w-page px-4 lg:px-8 flex h-full items-center","children":[["$","span",null,{"className":"flex h-11 items-center font-sans text-16 font-semibold text-accent","children":[["$","svg",null,{"aria-hidden":"true","width":"36","height":"28","viewBox":"0 0 36 28","fill":"currentColor","children":["$","path",null,{"d":"M0 25 10 3h6L6 25zm10 0L20 3h6L16 25zm10 0L30 3h6L26 25z"}]}],"Portfolio"]}],["$","$L4",null,{}]]}]}],["$","main",null,{"id":"main","tabIndex":-1,"className":"flex-1 pt-14 outline-none","children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$7",null,{"enter":"page-in","exit":"page-out","default":"none","children":["$","div",null,{"style":"$undefined","className":"mx-auto w-full max-w-page px-4 lg:px-8 flex flex-col items-start gap-6 py-24","children":[["$","h1",null,{"className":"text-28 font-semibold tracking-tight lg:text-56","children":"找不到頁面"}],["$","$La",null,{"href":"/","className":"pressable inline-flex h-11 items-center justify-center gap-2 px-6 text-14 font-medium disabled:cursor-not-allowed disabled:opacity-40 border border-border text-text not-disabled:hover:border-text","children":"返回作品"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"border-t border-border","children":["$","div",null,{"style":"$undefined","className":"mx-auto w-full max-w-page px-4 lg:px-8 py-8","children":["$","p",null,{"className":"text-14 text-text-muted","children":["© ",2026," ","作品集"]}]}]}],["$","$Lb",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":"$L17"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$18",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"-iYgoeoUYHUMocLXDXSeP"}
+d:C
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+11:null
+17:[["$","title","0",{"children":"找不到頁面｜作品集"}]]
