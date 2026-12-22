@@ -12,7 +12,7 @@ b:I[5150,["177","$2"],"RouteFocus"]
 d:"static/chunks/app/(home)/layout-f21636bdbe66a406.js"
 e:I[685,["790","$d"],"CardHistory"]
 12:"static/chunks/564-1e760cf8cfbfd085.js"
-13:"static/chunks/app/(home)/%40wall/page-4b7d877cdcbb4911.js"
+13:"static/chunks/app/(home)/%40wall/page-24821332b99c259a.js"
 14:I[9804,["500","$8","564","$12","642","$13"],"HomeView"]
 17:I[484,[],"OutletBoundary"]
 18:"$Sreact.suspense"

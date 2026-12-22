@@ -12,7 +12,7 @@ b:I[5150,["177","$2"],"RouteFocus"]
 f:"static/chunks/app/(home)/layout-f21636bdbe66a406.js"
 10:I[685,["790","$f"],"CardHistory"]
 16:"static/chunks/564-1e760cf8cfbfd085.js"
-17:"static/chunks/app/(home)/%40wall/page-4b7d877cdcbb4911.js"
+17:"static/chunks/app/(home)/%40wall/page-24821332b99c259a.js"
 18:I[9804,["500","$8","564","$16","642","$17"],"HomeView"]
 1c:"ViewportBoundary"
 1d:I[484,[],"$1c"]
